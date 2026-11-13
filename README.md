@@ -66,8 +66,8 @@ git clone https://github.com/tiyaagarwal/KRT-Airways.git
 1. User signs up / logs in
 2. Selects source and destination
 3. Searches available flights
-4. Enters passenger details
-5. Chooses seats
+4. Chooses seats
+5. Enters passenger details
 6. Makes payment
 7. Receives booking confirmation
 
